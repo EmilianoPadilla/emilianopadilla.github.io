@@ -1,0 +1,46 @@
+html {
+  /* px means "pixels". The base font size is now 10 pixels high */
+  font-size: 10px;
+  /* Replace PLACEHOLDER with the font-family property value you got from Google Fonts */
+  font-family: "Rubik", sans-serif;
+
+  h1 {
+    font-size: 70px;
+    text-align: center;
+    margin: 10px;
+    padding: 20px 0;
+    color: #2b2a29;
+    text-shadow: 3px 3px 1px rgb(0, 0, 0); /* Horizontal, vertical, blur radius, color */
+  }
+
+  p,
+  li {
+    font-size: 22px;
+    line-height: 2;
+    letter-spacing: 1px;
+  }
+
+  background-color: #302249;
+
+  body {
+    width: 600px;
+    margin: 20px auto; /* It is the space between the content and the edge of the website*/
+    background-color: #ff9500; 
+    padding: 0 20px 20px 20px; /* Top Right Bottom Left, it is the space between the content and the border */
+    border: 5px solid #ffd901ea;
+    } 
+
+  img {
+    display: block;
+    margin: 0 auto;
+    max-width: 50%;
+  }
+
+  .done {
+    color: darkseagreen;
+    text-decoration: line-through solid black 2px;
+  }
+  
+  
+  }
+
